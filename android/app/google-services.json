@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "913881137444",
+    "project_id": "hunarlink-app",
+    "storage_bucket": "hunarlink-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913881137444:android:1d275885c19c25bb7473b1",
+        "android_client_info": {
+          "package_name": "com.example.hunarlink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxJwm_Iidp3W7pjGjBbdkpnXT1gZOvEhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913881137444:android:44b66a384ea0bdcc7473b1",
+        "android_client_info": {
+          "package_name": "com.hunarlink.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxJwm_Iidp3W7pjGjBbdkpnXT1gZOvEhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

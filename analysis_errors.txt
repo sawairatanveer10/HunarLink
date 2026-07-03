@@ -1,0 +1,1075 @@
+Analyzing hunarlink...                                          
+
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:20:46 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:21:46 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:22:46 - unnecessary_underscores
+  error - Expected an identifier - lib\core\router\app_router.dart:23:6 - missing_identifier
+  error - Undefined name 'Replace' - lib\core\router\app_router.dart:23:8 - undefined_identifier
+  error - Undefined name 'home' - lib\core\router\app_router.dart:23:17 - undefined_identifier
+  error - Expected to find ',' - lib\core\router\app_router.dart:23:22 - expected_token
+  error - Undefined name 'and' - lib\core\router\app_router.dart:23:22 - undefined_identifier
+  error - Undefined name 'worker' - lib\core\router\app_router.dart:23:27 - undefined_identifier
+  error - Expected to find ',' - lib\core\router\app_router.dart:23:34 - expected_token
+  error - Undefined name 'routes' - lib\core\router\app_router.dart:23:34 - undefined_identifier
+  error - Expected to find ']' - lib\core\router\app_router.dart:23:40 - expected_token
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:12:9 - deprecated_member_use
+  error - Expected an identifier - lib\core\theme\app_theme.dart:17:7 - missing_identifier
+  error - Too many positional arguments: 0 expected, but 8 found - lib\core\theme\app_theme.dart:17:7 - extra_positional_arguments_could_be_named
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:18:7 - expected_token
+  error - Expected an identifier - lib\core\theme\app_theme.dart:30:7 - missing_identifier
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:31:7 - expected_token
+  error - Expected an identifier - lib\core\theme\app_theme.dart:47:7 - missing_identifier
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:48:7 - expected_token
+  error - Expected an identifier - lib\core\theme\app_theme.dart:59:7 - missing_identifier
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:60:7 - expected_token
+  error - Expected an identifier - lib\core\theme\app_theme.dart:66:7 - missing_identifier
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:67:7 - expected_token
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:68:21 - deprecated_member_use
+   info - 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:69:39 - deprecated_member_use
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:73:21 - deprecated_member_use
+   info - 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:74:39 - deprecated_member_use
+  error - Expected an identifier - lib\core\theme\app_theme.dart:80:7 - missing_identifier
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:81:7 - expected_token
+  error - The argument type 'TabBarTheme' can't be assigned to the parameter type 'TabBarThemeData?'.  - lib\core\theme\app_theme.dart:81:20 - argument_type_not_assignable
+  error - Expected an identifier - lib\core\theme\app_theme.dart:87:7 - missing_identifier
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:88:7 - expected_token
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\core\theme\app_theme.dart:88:18 - argument_type_not_assignable
+  error - Expected an identifier - lib\core\theme\app_theme.dart:97:7 - missing_identifier
+  error - Expected to find ',' - lib\core\theme\app_theme.dart:98:7 - expected_token
+  error - Expected an identifier - lib\features\auth\data\repositories\auth_repository.dart:26:5 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\data\repositories\auth_repository.dart:26:7 - expected_token
+  error - Undefined name 'Save' - lib\features\auth\data\repositories\auth_repository.dart:26:7 - undefined_identifier
+  error - Undefined class 'user' - lib\features\auth\data\repositories\auth_repository.dart:26:12 - undefined_class
+warning - The value of the local variable 'data' isn't used - lib\features\auth\data\repositories\auth_repository.dart:26:17 - unused_local_variable
+  error - Expected to find ';' - lib\features\auth\data\repositories\auth_repository.dart:26:17 - expected_token
+  error - Undefined class 'to' - lib\features\auth\data\repositories\auth_repository.dart:26:22 - undefined_class
+   info - The variable name 'Firestore' isn't a lowerCamelCase identifier - lib\features\auth\data\repositories\auth_repository.dart:26:25 - non_constant_identifier_names
+warning - The value of the local variable 'Firestore' isn't used - lib\features\auth\data\repositories\auth_repository.dart:26:25 - unused_local_variable
+  error - Expected to find ';' - lib\features\auth\data\repositories\auth_repository.dart:26:25 - expected_token
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\domain\providers\auth_provider.dart:4:1 - expected_executable
+  error - Undefined class 'Firebase' - lib\features\auth\domain\providers\auth_provider.dart:4:3 - undefined_class
+   info - The variable name 'Auth' isn't a lowerCamelCase identifier - lib\features\auth\domain\providers\auth_provider.dart:4:12 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:4:12 - expected_token
+   info - An uninitialized variable should have an explicit type annotation - lib\features\auth\domain\providers\auth_provider.dart:4:17 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\features\auth\domain\providers\auth_provider.dart:4:17 - strict_top_level_inference
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:4:17 - expected_token
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\auth\domain\providers\auth_provider.dart:4:17 - missing_const_final_var_or_type
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\domain\providers\auth_provider.dart:9:1 - expected_executable
+  error - Auth isn't a type - lib\features\auth\domain\providers\auth_provider.dart:9:3 - not_a_type
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:9:8 - expected_token
+  error - Undefined class 'stream' - lib\features\auth\domain\providers\auth_provider.dart:9:14 - undefined_class
+   info - The variable name '—' isn't a lowerCamelCase identifier - lib\features\auth\domain\providers\auth_provider.dart:9:21 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:9:21 - expected_token
+  error - Illegal character '8212' - lib\features\auth\domain\providers\auth_provider.dart:9:21 - illegal_character
+  error - Undefined class 'automatically' - lib\features\auth\domain\providers\auth_provider.dart:9:23 - undefined_class
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:9:37 - expected_token
+  error - Undefined class 'when' - lib\features\auth\domain\providers\auth_provider.dart:9:45 - undefined_class
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:9:50 - expected_token
+   info - An uninitialized variable should have an explicit type annotation - lib\features\auth\domain\providers\auth_provider.dart:9:55 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\features\auth\domain\providers\auth_provider.dart:9:55 - strict_top_level_inference
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:9:55 - expected_token
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\auth\domain\providers\auth_provider.dart:9:55 - missing_const_final_var_or_type
+   info - An uninitialized variable should have an explicit type annotation - lib\features\auth\domain\providers\auth_provider.dart:9:60 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\features\auth\domain\providers\auth_provider.dart:9:60 - strict_top_level_inference
+  error - 'in' can't be used as an identifier because it's a keyword - lib\features\auth\domain\providers\auth_provider.dart:9:60 - expected_identifier_but_got_keyword
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:9:60 - expected_token
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\auth\domain\providers\auth_provider.dart:9:60 - missing_const_final_var_or_type
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\domain\providers\auth_provider.dart:9:62 - expected_executable
+   info - An uninitialized variable should have an explicit type annotation - lib\features\auth\domain\providers\auth_provider.dart:9:63 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\features\auth\domain\providers\auth_provider.dart:9:63 - strict_top_level_inference
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:9:63 - expected_token
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\auth\domain\providers\auth_provider.dart:9:63 - missing_const_final_var_or_type
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\domain\providers\auth_provider.dart:14:1 - expected_executable
+  error - Undefined class 'Current' - lib\features\auth\domain\providers\auth_provider.dart:14:3 - undefined_class
+  error - Expected to find ';' - lib\features\auth\domain\providers\auth_provider.dart:14:11 - expected_token
+  error - The name 'user' is already defined - lib\features\auth\domain\providers\auth_provider.dart:14:11 - duplicate_definition
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\login_screen.dart:91:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\login_screen.dart:91:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\auth\presentation\screens\login_screen.dart:91:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\login_screen.dart:100:15 - missing_identifier
+  error - Undefined name 'Logo' - lib\features\auth\presentation\screens\login_screen.dart:100:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:101:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\login_screen.dart:140:15 - missing_identifier
+  error - Undefined name 'Email' - lib\features\auth\presentation\screens\login_screen.dart:140:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:141:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\auth\presentation\screens\login_screen.dart:154:45 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\login_screen.dart:154:61 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\auth\presentation\screens\login_screen.dart:154:61 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\login_screen.dart:173:15 - missing_identifier
+  error - Undefined name 'Password' - lib\features\auth\presentation\screens\login_screen.dart:173:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:174:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\auth\presentation\screens\login_screen.dart:187:45 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\login_screen.dart:187:61 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\auth\presentation\screens\login_screen.dart:187:61 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\login_screen.dart:203:32 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\login_screen.dart:203:48 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\auth\presentation\screens\login_screen.dart:203:48 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\login_screen.dart:215:15 - missing_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:216:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\login_screen.dart:238:15 - missing_identifier
+  error - Undefined name 'Login' - lib\features\auth\presentation\screens\login_screen.dart:238:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:238:23 - expected_token
+  error - Undefined name 'button' - lib\features\auth\presentation\screens\login_screen.dart:238:23 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:239:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\login_screen.dart:272:15 - missing_identifier
+  error - Undefined name 'Sign' - lib\features\auth\presentation\screens\login_screen.dart:272:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:272:22 - expected_token
+  error - Undefined name 'up' - lib\features\auth\presentation\screens\login_screen.dart:272:22 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:272:25 - expected_token
+  error - Undefined name 'link' - lib\features\auth\presentation\screens\login_screen.dart:272:25 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:273:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\login_screen.dart:306:15 - missing_identifier
+  error - Undefined name 'Worker' - lib\features\auth\presentation\screens\login_screen.dart:306:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:306:24 - expected_token
+  error - Undefined name 'register' - lib\features\auth\presentation\screens\login_screen.dart:306:24 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\login_screen.dart:307:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\auth\presentation\screens\onboarding_screen.dart:28:12 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\onboarding_screen.dart:28:28 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\auth\presentation\screens\onboarding_screen.dart:28:28 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\auth\presentation\screens\onboarding_screen.dart:35:12 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\onboarding_screen.dart:35:28 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'charcoal' - lib\features\auth\presentation\screens\onboarding_screen.dart:35:28 - const_with_undefined_constructor
+warning - The value of the local variable '<unnamed>' isn't used - lib\features\auth\presentation\screens\onboarding_screen.dart:41:16 - unused_local_variable
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:44:38 - missing_identifier
+  error - Illegal character '8592' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:40 - illegal_character
+  error - Undefined name '←' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:40 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:43 - expected_token
+  error - Undefined name 'login' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:43 - undefined_identifier
+  error - Undefined class 'hona' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:49 - undefined_class
+warning - The value of the local variable 'chahiye' isn't used - lib\features\auth\presentation\screens\onboarding_screen.dart:44:54 - unused_local_variable
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:44:63 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:63 - expected_token
+  error - Undefined class 'otp' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:64 - undefined_class
+warning - The value of the local variable 'nahi' isn't used - lib\features\auth\presentation\screens\onboarding_screen.dart:44:68 - unused_local_variable
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:68 - expected_token
+  error - Widget isn't a type - lib\features\auth\presentation\screens\onboarding_screen.dart:54:3 - not_a_type
+  error - '_OnboardingScreenState.build' ('dynamic Function(BuildContext)') isn't a valid override of 'State.build' ('Widget Function(BuildContext)') - lib\features\auth\presentation\screens\onboarding_screen.dart:54:10 - invalid_override
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\onboarding_screen.dart:56:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\onboarding_screen.dart:56:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\auth\presentation\screens\onboarding_screen.dart:56:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:60:13 - missing_identifier
+  error - Undefined name 'Skip' - lib\features\auth\presentation\screens\onboarding_screen.dart:60:15 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:60:20 - expected_token
+  error - Undefined name 'button' - lib\features\auth\presentation\screens\onboarding_screen.dart:60:20 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:61:13 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:75:13 - missing_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:75:20 - expected_token
+  error - Undefined name 'view' - lib\features\auth\presentation\screens\onboarding_screen.dart:75:20 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:76:13 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:88:13 - missing_identifier
+  error - Undefined name 'Dots' - lib\features\auth\presentation\screens\onboarding_screen.dart:88:15 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:88:20 - expected_token
+  error - Undefined name 'indicator' - lib\features\auth\presentation\screens\onboarding_screen.dart:88:20 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:89:13 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:103:13 - missing_identifier
+  error - Undefined name 'Button' - lib\features\auth\presentation\screens\onboarding_screen.dart:103:15 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:104:13 - expected_token
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\presentation\screens\onboarding_screen.dart:148:1 - expected_executable
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:148:3 - illegal_character
+  error - ── isn't a type - lib\features\auth\presentation\screens\onboarding_screen.dart:148:3 - not_a_type
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:148:4 - illegal_character
+   info - The variable name 'Single' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:148:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:148:6 - expected_token
+   info - The variable name 'Widget' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:148:18 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:148:18 - expected_token
+  error - The non-nullable variable 'Widget' must be initialized - lib\features\auth\presentation\screens\onboarding_screen.dart:148:18 - not_initialized_non_nullable_variable
+   info - An uninitialized variable should have an explicit type annotation - lib\features\auth\presentation\screens\onboarding_screen.dart:148:25 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\features\auth\presentation\screens\onboarding_screen.dart:148:25 - strict_top_level_inference
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:148:25 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:148:25 - expected_token
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:148:25 - illegal_character
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\auth\presentation\screens\onboarding_screen.dart:148:25 - missing_const_final_var_or_type
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:148:26 - illegal_character
+  error - Widget isn't a type - lib\features\auth\presentation\screens\onboarding_screen.dart:154:3 - not_a_type
+  error - '_OnboardingPage.build' ('dynamic Function(BuildContext)') isn't a valid override of 'StatelessWidget.build' ('Widget Function(BuildContext)') - lib\features\auth\presentation\screens\onboarding_screen.dart:154:10 - invalid_override
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:160:11 - missing_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:160:18 - expected_token
+  error - Undefined name 'circle' - lib\features\auth\presentation\screens\onboarding_screen.dart:160:18 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:161:11 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\onboarding_screen.dart:165:33 - deprecated_member_use
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:177:11 - missing_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:178:11 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:190:11 - missing_identifier
+  error - Undefined name 'Subtitle' - lib\features\auth\presentation\screens\onboarding_screen.dart:190:13 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\onboarding_screen.dart:191:11 - expected_token
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\presentation\screens\onboarding_screen.dart:206:1 - expected_executable
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:206:3 - illegal_character
+  error - ── isn't a type - lib\features\auth\presentation\screens\onboarding_screen.dart:206:3 - not_a_type
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:206:4 - illegal_character
+   info - The variable name 'Data' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:206:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:206:6 - expected_token
+  error - Undefined class 'Model' - lib\features\auth\presentation\screens\onboarding_screen.dart:206:11 - undefined_class
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:206:17 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:206:17 - expected_token
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:206:17 - illegal_character
+  error - The name '──' is already defined - lib\features\auth\presentation\screens\onboarding_screen.dart:206:17 - duplicate_definition
+  error - Illegal character '9472' - lib\features\auth\presentation\screens\onboarding_screen.dart:206:18 - illegal_character
+   info - Missing type annotation - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - strict_top_level_inference
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - missing_method_parameters
+  error - Operator '/' should declare exactly 1 parameters, but 0 found - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - wrong_number_of_parameters_for_operator
+  error - Operator declarations must be preceded by the keyword 'operator' - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - missing_keyword_operator
+  error - A function body must be provided - lib\features\auth\presentation\screens\signup_screen.dart:23:40 - missing_function_body
+  error - Expected a class member - lib\features\auth\presentation\screens\signup_screen.dart:23:40 - expected_class_member
+  error - Undefined class 'role' - lib\features\auth\presentation\screens\signup_screen.dart:23:48 - undefined_class
+   info - The variable name 'Future' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\signup_screen.dart:25:3 - non_constant_identifier_names
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\signup_screen.dart:25:3 - missing_method_parameters
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:25:10 - missing_identifier
+   info - Missing type annotation - lib\features\auth\presentation\screens\signup_screen.dart:25:16 - strict_top_level_inference
+  error - A function body must be provided - lib\features\auth\presentation\screens\signup_screen.dart:25:16 - missing_function_body
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:63:34 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\signup_screen.dart:63:36 - expected_token
+  error - Illegal character '8592' - lib\features\auth\presentation\screens\signup_screen.dart:63:36 - illegal_character
+  error - Undefined name '←' - lib\features\auth\presentation\screens\signup_screen.dart:63:36 - undefined_identifier
+  error - Undefined name 'worker' - lib\features\auth\presentation\screens\signup_screen.dart:63:38 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\signup_screen.dart:63:45 - expected_token
+  error - Undefined name 'setup' - lib\features\auth\presentation\screens\signup_screen.dart:63:45 - undefined_identifier
+  error - Undefined class 'pe' - lib\features\auth\presentation\screens\signup_screen.dart:63:51 - undefined_class
+warning - The value of the local variable 'bhejo' isn't used - lib\features\auth\presentation\screens\signup_screen.dart:63:54 - unused_local_variable
+  error - Expected to find ';' - lib\features\auth\presentation\screens\signup_screen.dart:63:54 - expected_token
+   info - Statements in an if should be enclosed in a block - lib\features\auth\presentation\screens\signup_screen.dart:79:7 - curly_braces_in_flow_control_structures
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:97:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:97:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\auth\presentation\screens\signup_screen.dart:97:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:115:15 - missing_identifier
+  error - Undefined name 'Header' - lib\features\auth\presentation\screens\signup_screen.dart:115:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:116:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:135:15 - missing_identifier
+  error - Undefined name 'Role' - lib\features\auth\presentation\screens\signup_screen.dart:135:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:135:22 - expected_token
+  error - Undefined name 'Selection' - lib\features\auth\presentation\screens\signup_screen.dart:135:22 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:136:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:147:19 - missing_identifier
+  error - Undefined name 'Customer' - lib\features\auth\presentation\screens\signup_screen.dart:147:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:147:30 - expected_token
+  error - Undefined name 'role' - lib\features\auth\presentation\screens\signup_screen.dart:147:30 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:148:19 - expected_token
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color'.  - lib\features\auth\presentation\screens\signup_screen.dart:160:36 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:162:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\auth\presentation\screens\signup_screen.dart:162:51 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:170:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:172:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textMuted' - lib\features\auth\presentation\screens\signup_screen.dart:172:53 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:180:40 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:182:55 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textDark' - lib\features\auth\presentation\screens\signup_screen.dart:182:55 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:190:40 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:192:55 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\auth\presentation\screens\signup_screen.dart:192:55 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:203:19 - missing_identifier
+  error - Undefined name 'Worker' - lib\features\auth\presentation\screens\signup_screen.dart:203:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:203:28 - expected_token
+  error - Undefined name 'role' - lib\features\auth\presentation\screens\signup_screen.dart:203:28 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:204:19 - expected_token
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:211:34 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:212:49 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'charcoal' - lib\features\auth\presentation\screens\signup_screen.dart:212:49 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\auth\presentation\screens\signup_screen.dart:216:36 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:217:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'charcoal' - lib\features\auth\presentation\screens\signup_screen.dart:217:51 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:218:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\auth\presentation\screens\signup_screen.dart:218:51 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:226:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:228:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textMuted' - lib\features\auth\presentation\screens\signup_screen.dart:228:53 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:236:40 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:238:55 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textDark' - lib\features\auth\presentation\screens\signup_screen.dart:238:55 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:246:40 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:248:55 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\auth\presentation\screens\signup_screen.dart:248:55 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:261:15 - missing_identifier
+  error - Undefined name 'Name' - lib\features\auth\presentation\screens\signup_screen.dart:261:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:261:22 - expected_token
+  error - Undefined name 'field' - lib\features\auth\presentation\screens\signup_screen.dart:261:22 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:262:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:272:15 - missing_identifier
+  error - Undefined name 'Email' - lib\features\auth\presentation\screens\signup_screen.dart:272:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:272:23 - expected_token
+  error - Undefined name 'field' - lib\features\auth\presentation\screens\signup_screen.dart:272:23 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:273:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:284:15 - missing_identifier
+  error - Undefined name 'Password' - lib\features\auth\presentation\screens\signup_screen.dart:284:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:284:26 - expected_token
+  error - Undefined name 'field' - lib\features\auth\presentation\screens\signup_screen.dart:284:26 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:285:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:297:28 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:297:44 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\auth\presentation\screens\signup_screen.dart:297:44 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:306:15 - missing_identifier
+  error - Undefined name 'Confirm' - lib\features\auth\presentation\screens\signup_screen.dart:306:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:306:25 - expected_token
+  error - Undefined name 'Password' - lib\features\auth\presentation\screens\signup_screen.dart:306:25 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:307:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:319:28 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:319:44 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\auth\presentation\screens\signup_screen.dart:319:44 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:326:15 - missing_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:327:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:349:15 - missing_identifier
+  error - Undefined name 'Sign' - lib\features\auth\presentation\screens\signup_screen.dart:349:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:349:22 - expected_token
+  error - Undefined name 'Up' - lib\features\auth\presentation\screens\signup_screen.dart:349:22 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:349:25 - expected_token
+  error - Undefined name 'button' - lib\features\auth\presentation\screens\signup_screen.dart:349:25 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:350:15 - expected_token
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:383:15 - missing_identifier
+  error - Undefined name 'Login' - lib\features\auth\presentation\screens\signup_screen.dart:383:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:383:23 - expected_token
+  error - Undefined name 'link' - lib\features\auth\presentation\screens\signup_screen.dart:383:23 - undefined_identifier
+  error - Expected to find ',' - lib\features\auth\presentation\screens\signup_screen.dart:384:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\auth\presentation\screens\signup_screen.dart:446:35 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:446:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\auth\presentation\screens\signup_screen.dart:446:51 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\auth\presentation\screens\signup_screen.dart:456:41 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\auth\presentation\screens\signup_screen.dart:456:57 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\auth\presentation\screens\signup_screen.dart:456:57 - const_with_undefined_constructor
+   info - Missing type annotation - lib\features\auth\presentation\screens\splash_screen.dart:26:2 - strict_top_level_inference
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\splash_screen.dart:26:2 - missing_method_parameters
+  error - Operator '/' should declare exactly 1 parameters, but 0 found - lib\features\auth\presentation\screens\splash_screen.dart:26:2 - wrong_number_of_parameters_for_operator
+  error - Operator declarations must be preceded by the keyword 'operator' - lib\features\auth\presentation\screens\splash_screen.dart:26:2 - missing_keyword_operator
+  error - A function body must be provided - lib\features\auth\presentation\screens\splash_screen.dart:26:4 - missing_function_body
+warning - The declaration '_navigate' isn't referenced - lib\features\auth\presentation\screens\splash_screen.dart:26:17 - unused_element
+   info - Missing type annotation - lib\features\auth\presentation\screens\splash_screen.dart:42:4 - strict_top_level_inference
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\splash_screen.dart:42:4 - missing_method_parameters
+  error - Operator '*' should declare exactly 1 parameters, but 0 found - lib\features\auth\presentation\screens\splash_screen.dart:42:4 - wrong_number_of_parameters_for_operator
+  error - Operator declarations must be preceded by the keyword 'operator' - lib\features\auth\presentation\screens\splash_screen.dart:42:4 - missing_keyword_operator
+   info - Missing type annotation - lib\features\auth\presentation\screens\splash_screen.dart:42:5 - strict_top_level_inference
+  error - A function body must be provided - lib\features\auth\presentation\screens\splash_screen.dart:42:5 - missing_function_body
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\splash_screen.dart:42:5 - missing_method_parameters
+  error - Operator '/' should declare exactly 1 parameters, but 0 found - lib\features\auth\presentation\screens\splash_screen.dart:42:5 - wrong_number_of_parameters_for_operator
+  error - Operator declarations must be preceded by the keyword 'operator' - lib\features\auth\presentation\screens\splash_screen.dart:42:5 - missing_keyword_operator
+  error - The name '/' is already defined - lib\features\auth\presentation\screens\splash_screen.dart:42:5 - duplicate_definition
+  error - A function body must be provided - lib\features\auth\presentation\screens\splash_screen.dart:43:2 - missing_function_body
+  error - The name '_navigate' is already defined - lib\features\auth\presentation\screens\splash_screen.dart:43:15 - duplicate_definition
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:56:5 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:56:7 - expected_token
+  error - Undefined name 'Firestore' - lib\features\auth\presentation\screens\splash_screen.dart:56:7 - undefined_identifier
+  error - Undefined class 'se' - lib\features\auth\presentation\screens\splash_screen.dart:56:17 - undefined_class
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:56:20 - expected_token
+  error - Undefined class 'check' - lib\features\auth\presentation\screens\splash_screen.dart:56:25 - undefined_class
+warning - The value of the local variable 'karo' isn't used - lib\features\auth\presentation\screens\splash_screen.dart:56:31 - unused_local_variable
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:56:31 - expected_token
+warning - The value of the local variable 'role' isn't used - lib\features\auth\presentation\screens\splash_screen.dart:62:11 - unused_local_variable
+  error - The name 'role' is already defined - lib\features\auth\presentation\screens\splash_screen.dart:62:11 - duplicate_definition
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:67:35 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:67:37 - expected_token
+  error - Undefined name 'Worker' - lib\features\auth\presentation\screens\splash_screen.dart:67:37 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:67:44 - expected_token
+  error - Undefined name 'dashboard' - lib\features\auth\presentation\screens\splash_screen.dart:67:44 - undefined_identifier
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:69:35 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:69:37 - expected_token
+  error - Undefined name 'Customer' - lib\features\auth\presentation\screens\splash_screen.dart:69:37 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:69:46 - expected_token
+  error - Undefined name 'home' - lib\features\auth\presentation\screens\splash_screen.dart:69:46 - undefined_identifier
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:119:9 - missing_identifier
+  error - Expected to find ';' - lib\features\customer\presentation\screens\book_worker_screen.dart:119:11 - expected_token
+  error - Undefined name 'Success' - lib\features\customer\presentation\screens\book_worker_screen.dart:119:11 - undefined_identifier
+  error - Undefined class 'dialog' - lib\features\customer\presentation\screens\book_worker_screen.dart:119:19 - undefined_class
+warning - The value of the local variable 'showDialog' isn't used - lib\features\customer\presentation\screens\book_worker_screen.dart:120:9 - unused_local_variable
+  error - Expected to find ';' - lib\features\customer\presentation\screens\book_worker_screen.dart:120:9 - expected_token
+  error - The name 'success' isn't a class - lib\features\customer\presentation\screens\book_worker_screen.dart:134:34 - creation_with_non_type
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:168:40 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:168:56 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\book_worker_screen.dart:168:56 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:202:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:202:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\customer\presentation\screens\book_worker_screen.dart:202:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:228:15 - missing_identifier
+  error - Undefined name 'Worker' - lib\features\customer\presentation\screens\book_worker_screen.dart:228:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:228:24 - expected_token
+  error - Undefined name 'info' - lib\features\customer\presentation\screens\book_worker_screen.dart:228:24 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:228:29 - expected_token
+  error - Undefined name 'card' - lib\features\customer\presentation\screens\book_worker_screen.dart:228:29 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:229:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:234:45 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:234:61 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\book_worker_screen.dart:234:61 - const_with_undefined_constructor
+  error - The name 'primary' isn't a class - lib\features\customer\presentation\screens\book_worker_screen.dart:242:38 - creation_with_non_type
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:272:21 - missing_identifier
+  error - Undefined name 'Trust' - lib\features\customer\presentation\screens\book_worker_screen.dart:272:23 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:272:29 - expected_token
+  error - Undefined name 'score' - lib\features\customer\presentation\screens\book_worker_screen.dart:272:29 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:273:21 - expected_token
+  error - The name 'success' isn't a class - lib\features\customer\presentation\screens\book_worker_screen.dart:277:38 - creation_with_non_type
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:302:15 - missing_identifier
+  error - Undefined name 'Address' - lib\features\customer\presentation\screens\book_worker_screen.dart:302:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:303:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:309:45 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:309:61 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\book_worker_screen.dart:309:61 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:327:15 - missing_identifier
+  error - Undefined name 'Problem' - lib\features\customer\presentation\screens\book_worker_screen.dart:327:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:327:25 - expected_token
+  error - Undefined name 'description' - lib\features\customer\presentation\screens\book_worker_screen.dart:327:25 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:328:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:334:45 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:334:61 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\book_worker_screen.dart:334:61 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:352:15 - missing_identifier
+  error - Undefined name 'Date' - lib\features\customer\presentation\screens\book_worker_screen.dart:352:17 - undefined_identifier
+  error - Undefined name 'Time' - lib\features\customer\presentation\screens\book_worker_screen.dart:352:24 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:352:29 - expected_token
+  error - Undefined name 'row' - lib\features\customer\presentation\screens\book_worker_screen.dart:352:29 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:353:15 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:357:19 - missing_identifier
+  error - Undefined name 'Date' - lib\features\customer\presentation\screens\book_worker_screen.dart:357:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:357:26 - expected_token
+  error - Undefined name 'picker' - lib\features\customer\presentation\screens\book_worker_screen.dart:357:26 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:358:19 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:367:49 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:367:65 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\book_worker_screen.dart:367:65 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:380:40 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:382:55 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textDark' - lib\features\customer\presentation\screens\book_worker_screen.dart:382:55 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:394:19 - missing_identifier
+  error - Undefined name 'Time' - lib\features\customer\presentation\screens\book_worker_screen.dart:394:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:394:26 - expected_token
+  error - Undefined name 'picker' - lib\features\customer\presentation\screens\book_worker_screen.dart:394:26 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:395:19 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:404:49 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:404:65 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\book_worker_screen.dart:404:65 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:417:40 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:419:55 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textDark' - lib\features\customer\presentation\screens\book_worker_screen.dart:419:55 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:431:15 - missing_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:432:15 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\book_worker_screen.dart:454:15 - missing_identifier
+  error - Undefined name 'Confirm' - lib\features\customer\presentation\screens\book_worker_screen.dart:454:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:454:25 - expected_token
+  error - Undefined name 'button' - lib\features\customer\presentation\screens\book_worker_screen.dart:454:25 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\book_worker_screen.dart:455:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\book_worker_screen.dart:460:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\book_worker_screen.dart:460:54 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\book_worker_screen.dart:460:54 - const_with_undefined_constructor
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_main_screen.dart:32:35 - deprecated_member_use
+  error - The name 'primary' isn't a class - lib\features\customer\presentation\screens\customer_main_screen.dart:96:23 - creation_with_non_type
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\customer_main_screen.dart:106:22 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_main_screen.dart:107:37 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\customer_main_screen.dart:107:37 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_main_screen.dart:108:37 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\customer\presentation\screens\customer_main_screen.dart:108:37 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\customer_main_screen.dart:118:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_main_screen.dart:119:39 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\customer_main_screen.dart:119:39 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_main_screen.dart:120:39 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\customer\presentation\screens\customer_main_screen.dart:120:39 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\customer_profile_screen.dart:17:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_profile_screen.dart:17:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\customer\presentation\screens\customer_profile_screen.dart:17:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\customer_profile_screen.dart:33:19 - missing_identifier
+  error - Undefined name 'Header' - lib\features\customer\presentation\screens\customer_profile_screen.dart:33:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\customer_profile_screen.dart:34:19 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_profile_screen.dart:50:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_profile_screen.dart:80:49 - deprecated_member_use
+  error - Expected an identifier - lib\features\customer\presentation\screens\customer_profile_screen.dart:106:19 - missing_identifier
+  error - Undefined name 'Menu' - lib\features\customer\presentation\screens\customer_profile_screen.dart:106:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\customer_profile_screen.dart:106:26 - expected_token
+  error - Undefined name 'items' - lib\features\customer\presentation\screens\customer_profile_screen.dart:106:26 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\customer_profile_screen.dart:107:19 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\customer_profile_screen.dart:115:34 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_profile_screen.dart:115:50 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\customer_profile_screen.dart:115:50 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\customer_profile_screen.dart:133:25 - missing_identifier
+  error - Undefined name 'Logout' - lib\features\customer\presentation\screens\customer_profile_screen.dart:133:27 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\customer_profile_screen.dart:134:25 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\customer_profile_screen.dart:149:35 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_profile_screen.dart:149:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'danger' - lib\features\customer\presentation\screens\customer_profile_screen.dart:149:51 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\customer_profile_screen.dart:196:37 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\customer_profile_screen.dart:196:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\customer_profile_screen.dart:196:53 - const_with_undefined_constructor
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_profile_screen.dart:204:30 - deprecated_member_use
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\home_screen.dart:14:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:14:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\customer\presentation\screens\home_screen.dart:14:40 - const_with_undefined_constructor
+  error - Expected a method, getter, setter or operator declaration - lib\features\customer\presentation\screens\home_screen.dart:61:1 - expected_executable
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:61:3 - illegal_character
+  error - ── isn't a type - lib\features\customer\presentation\screens\home_screen.dart:61:3 - not_a_type
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:61:4 - illegal_character
+   info - The variable name 'Top' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:61:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:61:6 - expected_token
+  error - Undefined class 'Bar' - lib\features\customer\presentation\screens\home_screen.dart:61:10 - undefined_class
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:61:14 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:61:14 - expected_token
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:61:14 - illegal_character
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:61:15 - illegal_character
+  error - Expected an identifier - lib\features\customer\presentation\screens\home_screen.dart:104:15 - missing_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:104:30 - expected_token
+  error - Undefined name 'bell' - lib\features\customer\presentation\screens\home_screen.dart:104:30 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:105:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\home_screen.dart:111:45 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:111:61 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\home_screen.dart:111:61 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\home_screen.dart:117:15 - missing_identifier
+  error - Undefined name 'Profile' - lib\features\customer\presentation\screens\home_screen.dart:117:17 - undefined_identifier
+  error - Undefined name 'Logout' - lib\features\customer\presentation\screens\home_screen.dart:117:27 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:118:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\home_screen.dart:127:28 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:127:44 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\home_screen.dart:127:44 - const_with_undefined_constructor
+  error - Expected a method, getter, setter or operator declaration - lib\features\customer\presentation\screens\home_screen.dart:142:1 - expected_executable
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:142:3 - illegal_character
+  error - ── isn't a type - lib\features\customer\presentation\screens\home_screen.dart:142:3 - not_a_type
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:142:4 - illegal_character
+   info - The variable name 'Search' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:142:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:142:6 - expected_token
+  error - Undefined class 'Bar' - lib\features\customer\presentation\screens\home_screen.dart:142:13 - undefined_class
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:142:17 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:142:17 - expected_token
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:142:17 - illegal_character
+  error - The name '──' is already defined - lib\features\customer\presentation\screens\home_screen.dart:142:17 - duplicate_definition
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:142:18 - illegal_character
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\home_screen.dart:152:37 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:152:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\home_screen.dart:152:53 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\home_screen.dart:162:11 - missing_identifier
+  error - Invalid constant value - lib\features\customer\presentation\screens\home_screen.dart:162:11 - invalid_constant
+  error - Too many positional arguments: 0 expected, but 7 found - lib\features\customer\presentation\screens\home_screen.dart:162:11 - extra_positional_arguments_could_be_named
+  error - Undefined name 'removed' - lib\features\customer\presentation\screens\home_screen.dart:162:13 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:162:21 - expected_token
+  error - Invalid constant value - lib\features\customer\presentation\screens\home_screen.dart:162:21 - invalid_constant
+  error - Undefined name 'readOnly' - lib\features\customer\presentation\screens\home_screen.dart:162:21 - undefined_identifier
+  error - Undefined name 'onTap' - lib\features\customer\presentation\screens\home_screen.dart:162:32 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:162:38 - expected_token
+  error - Invalid constant value - lib\features\customer\presentation\screens\home_screen.dart:162:38 - invalid_constant
+  error - Undefined name 'to' - lib\features\customer\presentation\screens\home_screen.dart:162:38 - undefined_identifier
+  error - Undefined name 'search' - lib\features\customer\presentation\screens\home_screen.dart:162:42 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\features\customer\presentation\screens\home_screen.dart:162:49 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:162:49 - expected_token
+  error - Undefined name 'since' - lib\features\customer\presentation\screens\home_screen.dart:162:49 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\features\customer\presentation\screens\home_screen.dart:162:55 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:162:55 - expected_token
+  error - Undefined name 'route' - lib\features\customer\presentation\screens\home_screen.dart:162:55 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\features\customer\presentation\screens\home_screen.dart:162:61 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:162:61 - expected_token
+  error - Undefined name 'doesn' - lib\features\customer\presentation\screens\home_screen.dart:162:61 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:162:66 - expected_token
+  error - Unterminated string literal - lib\features\customer\presentation\screens\home_screen.dart:162:77 - unterminated_string_literal
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:163:11 - expected_token
+  error - Expected a method, getter, setter or operator declaration - lib\features\customer\presentation\screens\home_screen.dart:177:1 - expected_executable
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:177:3 - illegal_character
+  error - ── isn't a type - lib\features\customer\presentation\screens\home_screen.dart:177:3 - not_a_type
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:177:4 - illegal_character
+   info - The variable name 'Banner' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:177:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:177:6 - expected_token
+   info - An uninitialized variable should have an explicit type annotation - lib\features\customer\presentation\screens\home_screen.dart:177:13 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\features\customer\presentation\screens\home_screen.dart:177:13 - strict_top_level_inference
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:177:13 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:177:13 - expected_token
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:177:13 - illegal_character
+  error - The name '──' is already defined - lib\features\customer\presentation\screens\home_screen.dart:177:13 - duplicate_definition
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\customer\presentation\screens\home_screen.dart:177:13 - missing_const_final_var_or_type
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:177:14 - illegal_character
+  error - Expected a method, getter, setter or operator declaration - lib\features\customer\presentation\screens\home_screen.dart:239:1 - expected_executable
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:239:3 - illegal_character
+  error - ── isn't a type - lib\features\customer\presentation\screens\home_screen.dart:239:3 - not_a_type
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:239:4 - illegal_character
+   info - The variable name 'Categories' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:239:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:239:6 - expected_token
+  error - Undefined class 'Grid' - lib\features\customer\presentation\screens\home_screen.dart:239:17 - undefined_class
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:239:22 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:239:22 - expected_token
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:239:22 - illegal_character
+  error - The name '──' is already defined - lib\features\customer\presentation\screens\home_screen.dart:239:22 - duplicate_definition
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:239:23 - illegal_character
+  error - Expected a method, getter, setter or operator declaration - lib\features\customer\presentation\screens\home_screen.dart:316:1 - expected_executable
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:316:3 - illegal_character
+  error - ── isn't a type - lib\features\customer\presentation\screens\home_screen.dart:316:3 - not_a_type
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:316:4 - illegal_character
+   info - The variable name 'Workers' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:316:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:316:6 - expected_token
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\customer\presentation\screens\home_screen.dart:316:19 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\customer\presentation\screens\home_screen.dart:316:19 - expected_token
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:316:19 - illegal_character
+  error - The name '──' is already defined - lib\features\customer\presentation\screens\home_screen.dart:316:19 - duplicate_definition
+  error - The non-nullable variable '──' must be initialized - lib\features\customer\presentation\screens\home_screen.dart:316:19 - not_initialized_non_nullable_variable
+  error - Illegal character '9472' - lib\features\customer\presentation\screens\home_screen.dart:316:20 - illegal_character
+  error - A value of type 'AppColors' can't be returned from the function '_trustColor' because it has a return type of 'Color' - lib\features\customer\presentation\screens\home_screen.dart:369:36 - return_of_invalid_type
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:369:52 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\customer\presentation\screens\home_screen.dart:369:52 - const_with_undefined_constructor
+  error - A value of type 'AppColors' can't be returned from the function '_trustColor' because it has a return type of 'Color' - lib\features\customer\presentation\screens\home_screen.dart:370:36 - return_of_invalid_type
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:370:52 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'warning' - lib\features\customer\presentation\screens\home_screen.dart:370:52 - const_with_undefined_constructor
+  error - A value of type 'AppColors' can't be returned from the function '_trustColor' because it has a return type of 'Color' - lib\features\customer\presentation\screens\home_screen.dart:371:12 - return_of_invalid_type
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:371:28 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'danger' - lib\features\customer\presentation\screens\home_screen.dart:371:28 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\home_screen.dart:381:35 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:381:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\home_screen.dart:381:51 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\home_screen.dart:392:11 - missing_identifier
+  error - Undefined name 'Avatar' - lib\features\customer\presentation\screens\home_screen.dart:392:13 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:393:11 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\home_screen.dart:404:11 - missing_identifier
+  error - Undefined name 'Info' - lib\features\customer\presentation\screens\home_screen.dart:404:13 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:405:11 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\home_screen.dart:452:11 - missing_identifier
+  error - Undefined name 'Trust' - lib\features\customer\presentation\screens\home_screen.dart:452:13 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:452:19 - expected_token
+  error - Undefined name 'Score' - lib\features\customer\presentation\screens\home_screen.dart:452:19 - undefined_identifier
+  error - Undefined name 'Book' - lib\features\customer\presentation\screens\home_screen.dart:452:27 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:452:32 - expected_token
+  error - Undefined name 'Button' - lib\features\customer\presentation\screens\home_screen.dart:452:32 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:453:11 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\home_screen.dart:480:15 - missing_identifier
+  error - Illegal character '9989' - lib\features\customer\presentation\screens\home_screen.dart:480:17 - illegal_character
+  error - Undefined name '✅' - lib\features\customer\presentation\screens\home_screen.dart:480:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:480:19 - expected_token
+  error - Undefined name 'Fixed' - lib\features\customer\presentation\screens\home_screen.dart:480:19 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:480:25 - expected_token
+  error - Undefined name 'Book' - lib\features\customer\presentation\screens\home_screen.dart:480:25 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:480:30 - expected_token
+  error - Undefined name 'button' - lib\features\customer\presentation\screens\home_screen.dart:480:30 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:480:37 - expected_token
+  error - Undefined name 'navigation' - lib\features\customer\presentation\screens\home_screen.dart:480:37 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\home_screen.dart:481:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\home_screen.dart:492:28 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\home_screen.dart:492:44 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\home_screen.dart:492:44 - const_with_undefined_constructor
+  error - A value of type 'AppColors' can't be returned from the method '_statusColor' because it has a return type of 'Color' - lib\features\customer\presentation\screens\my_bookings_screen.dart:11:31 - return_of_invalid_type
+  error - Expected to find '(' - lib\features\customer\presentation\screens\my_bookings_screen.dart:11:47 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\customer\presentation\screens\my_bookings_screen.dart:11:47 - const_with_undefined_constructor
+  error - A value of type 'AppColors' can't be returned from the method '_statusColor' because it has a return type of 'Color' - lib\features\customer\presentation\screens\my_bookings_screen.dart:12:31 - return_of_invalid_type
+  error - Expected to find '(' - lib\features\customer\presentation\screens\my_bookings_screen.dart:12:47 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'danger' - lib\features\customer\presentation\screens\my_bookings_screen.dart:12:47 - const_with_undefined_constructor
+  error - A value of type 'AppColors' can't be returned from the method '_statusColor' because it has a return type of 'Color' - lib\features\customer\presentation\screens\my_bookings_screen.dart:13:32 - return_of_invalid_type
+  error - Expected to find '(' - lib\features\customer\presentation\screens\my_bookings_screen.dart:13:48 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\customer\presentation\screens\my_bookings_screen.dart:13:48 - const_with_undefined_constructor
+  error - A value of type 'AppColors' can't be returned from the method '_statusColor' because it has a return type of 'Color' - lib\features\customer\presentation\screens\my_bookings_screen.dart:14:23 - return_of_invalid_type
+  error - Expected to find '(' - lib\features\customer\presentation\screens\my_bookings_screen.dart:14:39 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'warning' - lib\features\customer\presentation\screens\my_bookings_screen.dart:14:39 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\my_bookings_screen.dart:32:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\my_bookings_screen.dart:32:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\customer\presentation\screens\my_bookings_screen.dart:32:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\my_bookings_screen.dart:37:13 - missing_identifier
+  error - Undefined name 'Header' - lib\features\customer\presentation\screens\my_bookings_screen.dart:37:15 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\my_bookings_screen.dart:38:13 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\my_bookings_screen.dart:60:13 - missing_identifier
+  error - Undefined name 'Bookings' - lib\features\customer\presentation\screens\my_bookings_screen.dart:60:15 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\my_bookings_screen.dart:60:24 - expected_token
+  error - Undefined name 'list' - lib\features\customer\presentation\screens\my_bookings_screen.dart:60:24 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\my_bookings_screen.dart:61:13 - expected_token
+  error - The name 'primary' isn't a class - lib\features\customer\presentation\screens\my_bookings_screen.dart:88:44 - creation_with_non_type
+   info - Unnecessary use of multiple underscores - lib\features\customer\presentation\screens\my_bookings_screen.dart:123:43 - unnecessary_underscores
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\my_bookings_screen.dart:137:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\my_bookings_screen.dart:137:54 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\my_bookings_screen.dart:137:54 - const_with_undefined_constructor
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\my_bookings_screen.dart:140:51 - deprecated_member_use
+  error - The name 'primary' isn't a class - lib\features\customer\presentation\screens\my_bookings_screen.dart:159:54 - creation_with_non_type
+  error - Expected an identifier - lib\features\customer\presentation\screens\my_bookings_screen.dart:194:33 - missing_identifier
+  error - Undefined name 'Status' - lib\features\customer\presentation\screens\my_bookings_screen.dart:194:35 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\my_bookings_screen.dart:194:42 - expected_token
+  error - Undefined name 'badge' - lib\features\customer\presentation\screens\my_bookings_screen.dart:194:42 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\my_bookings_screen.dart:195:33 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\my_bookings_screen.dart:200:53 - deprecated_member_use
+  error - Expected an identifier - lib\features\customer\presentation\screens\my_bookings_screen.dart:231:29 - missing_identifier
+  error - Undefined name 'Address' - lib\features\customer\presentation\screens\my_bookings_screen.dart:231:31 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\my_bookings_screen.dart:232:29 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\my_bookings_screen.dart:253:29 - missing_identifier
+  error - Undefined name 'Description' - lib\features\customer\presentation\screens\my_bookings_screen.dart:253:31 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\my_bookings_screen.dart:254:29 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\worker_profile_screen.dart:17:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\worker_profile_screen.dart:17:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\customer\presentation\screens\worker_profile_screen.dart:17:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\customer\presentation\screens\worker_profile_screen.dart:37:19 - missing_identifier
+  error - Undefined name 'Header' - lib\features\customer\presentation\screens\worker_profile_screen.dart:37:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\worker_profile_screen.dart:38:19 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:54:49 - deprecated_member_use
+  error - Expected an identifier - lib\features\customer\presentation\screens\worker_profile_screen.dart:88:25 - missing_identifier
+  error - Undefined name 'Stats' - lib\features\customer\presentation\screens\worker_profile_screen.dart:88:27 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\worker_profile_screen.dart:88:33 - expected_token
+  error - Undefined name 'row' - lib\features\customer\presentation\screens\worker_profile_screen.dart:88:33 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\worker_profile_screen.dart:89:25 - expected_token
+  error - Expected an identifier - lib\features\customer\presentation\screens\worker_profile_screen.dart:108:19 - missing_identifier
+  error - Undefined name 'Skills' - lib\features\customer\presentation\screens\worker_profile_screen.dart:108:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\worker_profile_screen.dart:109:19 - expected_token
+  error - The name 'charcoal' isn't a class - lib\features\customer\presentation\screens\worker_profile_screen.dart:135:54 - creation_with_non_type
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:142:48 - deprecated_member_use
+  error - Expected an identifier - lib\features\customer\presentation\screens\worker_profile_screen.dart:161:19 - missing_identifier
+  error - Undefined name 'Menu' - lib\features\customer\presentation\screens\worker_profile_screen.dart:161:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\customer\presentation\screens\worker_profile_screen.dart:162:19 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\worker_profile_screen.dart:170:34 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\worker_profile_screen.dart:170:50 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'charcoal' - lib\features\customer\presentation\screens\worker_profile_screen.dart:170:50 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\customer\presentation\screens\worker_profile_screen.dart:196:35 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\worker_profile_screen.dart:196:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'danger' - lib\features\customer\presentation\screens\worker_profile_screen.dart:196:51 - const_with_undefined_constructor
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:232:29 - deprecated_member_use
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\customer\presentation\screens\worker_profile_screen.dart:276:37 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\customer\presentation\screens\worker_profile_screen.dart:276:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\customer\presentation\screens\worker_profile_screen.dart:276:53 - const_with_undefined_constructor
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:284:30 - deprecated_member_use
+  error - The name 'EarningsScreen' isn't a class - lib\features\worker\presentation\screens\earnings_screen.dart:25:11 - creation_with_non_type
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\earnings_screen.dart:68:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\earnings_screen.dart:110:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\earnings_screen.dart:207:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\job_management_screen.dart:105:76 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\worker\presentation\screens\job_management_screen.dart:117:33 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\my_jobs_screen.dart:134:44 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\worker\presentation\screens\my_jobs_screen.dart:168:33 - unnecessary_underscores
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:16:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:16:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:16:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:53:19 - missing_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:53:25 - expected_token
+  error - Undefined name 'bar' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:53:25 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:54:19 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:56:19 - missing_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:57:19 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:59:19 - missing_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:59:27 - expected_token
+  error - Undefined name 'Score' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:59:27 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:59:33 - expected_token
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:60:19 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:62:19 - missing_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:62:34 - expected_token
+  error - Undefined name 'toggle' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:62:34 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:63:19 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:65:19 - missing_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:65:30 - expected_token
+  error - Undefined name 'requests' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:65:30 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:66:19 - expected_token
+  error - Expected a method, getter, setter or operator declaration - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:1 - expected_executable
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:3 - illegal_character
+  error - ── isn't a type - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:3 - not_a_type
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:4 - illegal_character
+   info - The variable name 'Top' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:6 - expected_token
+  error - Undefined class 'Bar' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:10 - undefined_class
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:14 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:14 - expected_token
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:14 - illegal_character
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:79:15 - illegal_character
+  error - Expected a method, getter, setter or operator declaration - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:1 - expected_executable
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:3 - illegal_character
+  error - ── isn't a type - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:3 - not_a_type
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:4 - illegal_character
+   info - The variable name 'Stats' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:6 - expected_token
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:16 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:16 - expected_token
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:16 - illegal_character
+  error - The name '──' is already defined - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:16 - duplicate_definition
+  error - The non-nullable variable '──' must be initialized - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:16 - not_initialized_non_nullable_variable
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:163:17 - illegal_character
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:178:20 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:178:36 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:178:36 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:185:20 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:185:36 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'warning' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:185:36 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:192:20 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:192:36 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:192:36 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:221:37 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:221:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:221:53 - const_with_undefined_constructor
+  error - Expected a method, getter, setter or operator declaration - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:1 - expected_executable
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:3 - illegal_character
+  error - ── isn't a type - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:3 - not_a_type
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:4 - illegal_character
+   info - The variable name 'Trust' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:6 - expected_token
+  error - Undefined class 'Score' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:12 - undefined_class
+   info - The variable name 'Card' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:18 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:18 - expected_token
+   info - An uninitialized variable should have an explicit type annotation - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:23 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:23 - strict_top_level_inference
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:23 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:23 - expected_token
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:23 - illegal_character
+  error - The name '──' is already defined - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:23 - duplicate_definition
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:23 - missing_const_final_var_or_type
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:251:24 - illegal_character
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:260:27 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:260:27 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:262:31 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'warning' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:262:31 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:263:31 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'danger' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:263:31 - const_with_undefined_constructor
+  error - The method 'withOpacity' isn't defined for the type 'AppColors' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:276:24 - undefined_method
+  error - The method 'withOpacity' isn't defined for the type 'AppColors' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:278:43 - undefined_method
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:282:13 - missing_identifier
+  error - Undefined name 'Score' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:282:15 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:282:21 - expected_token
+  error - Undefined name 'circle' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:282:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:283:13 - expected_token
+  error - The method 'withOpacity' isn't defined for the type 'AppColors' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:287:30 - undefined_method
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:289:43 - argument_type_not_assignable
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:299:30 - argument_type_not_assignable
+  error - The method 'withOpacity' isn't defined for the type 'AppColors' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:306:36 - undefined_method
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:322:34 - argument_type_not_assignable
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:328:34 - argument_type_not_assignable
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:340:30 - argument_type_not_assignable
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:344:19 - missing_identifier
+  error - Undefined name 'Progress' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:344:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:344:30 - expected_token
+  error - Undefined name 'bar' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:344:30 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:345:19 - expected_token
+  error - The method 'withOpacity' isn't defined for the type 'AppColors' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:349:46 - undefined_method
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:350:58 - argument_type_not_assignable
+  error - Expected a method, getter, setter or operator declaration - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:1 - expected_executable
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:3 - illegal_character
+  error - ── isn't a type - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:3 - not_a_type
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:4 - illegal_character
+   info - The variable name 'Availability' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:6 - expected_token
+  error - Undefined class 'Toggle' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:19 - undefined_class
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:26 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:26 - expected_token
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:26 - illegal_character
+  error - The name '──' is already defined - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:26 - duplicate_definition
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:364:27 - illegal_character
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:381:37 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:381:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:381:53 - const_with_undefined_constructor
+  error - The name 'success' isn't a class - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:393:33 - creation_with_non_type
+  error - The name 'textLight' isn't a class - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:394:33 - creation_with_non_type
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:401:28 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:402:43 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:402:43 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:403:43 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:403:43 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:423:32 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:424:47 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:424:47 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:425:47 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:425:47 - const_with_undefined_constructor
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:434:15 - deprecated_member_use
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:434:28 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:434:44 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:434:44 - const_with_undefined_constructor
+  error - Expected a method, getter, setter or operator declaration - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:1 - expected_executable
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:3 - illegal_character
+  error - ── isn't a type - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:3 - not_a_type
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:4 - illegal_character
+   info - The variable name 'Incoming' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:6 - expected_token
+  error - Undefined class 'Requests' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:15 - undefined_class
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:24 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:24 - expected_token
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:24 - illegal_character
+  error - The name '──' is already defined - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:24 - duplicate_definition
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:449:25 - illegal_character
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:490:47 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:490:63 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:490:63 - const_with_undefined_constructor
+   info - Unnecessary use of multiple underscores - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:513:39 - unnecessary_underscores
+  error - Expected a method, getter, setter or operator declaration - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:1 - expected_executable
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:3 - illegal_character
+  error - ── isn't a type - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:3 - not_a_type
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:4 - illegal_character
+   info - The variable name 'Request' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:6 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:6 - expected_token
+  error - Card isn't a type - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:14 - not_a_type
+   info - The variable name '──' isn't a lowerCamelCase identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:19 - non_constant_identifier_names
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:19 - expected_token
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:19 - illegal_character
+  error - The name '──' is already defined - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:19 - duplicate_definition
+  error - Illegal character '9472' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:530:20 - illegal_character
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:543:35 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:543:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:543:51 - const_with_undefined_constructor
+  error - The name 'warning' isn't a class - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:563:32 - creation_with_non_type
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:614:15 - missing_identifier
+  error - Undefined name 'Accept' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:614:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:615:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:624:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:624:54 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'success' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:624:54 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:635:15 - missing_identifier
+  error - Undefined name 'Decline' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:635:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:636:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:645:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:645:54 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'danger' - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:645:54 - const_with_undefined_constructor
+   info - The private field _isCustomerMode could be 'final' - lib\features\worker\presentation\screens\worker_main_screen.dart:21:8 - prefer_final_fields
+  error - The name 'EarningsScreen' isn't a class - lib\features\worker\presentation\screens\worker_main_screen.dart:26:9 - creation_with_non_type
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:26:32 - missing_identifier
+  error - Illegal character '8592' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:34 - illegal_character
+  error - Undefined name '←' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:34 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:36 - expected_token
+  error - Undefined name 'add' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:36 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:40 - expected_token
+  error - Undefined name 'karo' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:40 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_main_screen.dart:27:3 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:45:11 - missing_identifier
+  error - Undefined name 'Mode' - lib\features\worker\presentation\screens\worker_main_screen.dart:45:13 - undefined_identifier
+  error - Expected to find ']' - lib\features\worker\presentation\screens\worker_main_screen.dart:45:18 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_main_screen.dart:118:35 - deprecated_member_use
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:131:21 - missing_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_main_screen.dart:195:23 - deprecated_member_use
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_main_screen.dart:205:22 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_main_screen.dart:205:57 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\worker\presentation\screens\worker_main_screen.dart:205:57 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_main_screen.dart:214:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_main_screen.dart:214:59 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\worker\presentation\screens\worker_main_screen.dart:214:59 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_profile_screen.dart:17:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_screen.dart:17:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\worker\presentation\screens\worker_profile_screen.dart:17:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_screen.dart:37:19 - missing_identifier
+  error - Undefined name 'Header' - lib\features\worker\presentation\screens\worker_profile_screen.dart:37:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_screen.dart:38:19 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:54:49 - deprecated_member_use
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_screen.dart:88:25 - missing_identifier
+  error - Undefined name 'Stats' - lib\features\worker\presentation\screens\worker_profile_screen.dart:88:27 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_screen.dart:88:33 - expected_token
+  error - Undefined name 'row' - lib\features\worker\presentation\screens\worker_profile_screen.dart:88:33 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_screen.dart:89:25 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_screen.dart:108:19 - missing_identifier
+  error - Undefined name 'Skills' - lib\features\worker\presentation\screens\worker_profile_screen.dart:108:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_screen.dart:109:19 - expected_token
+  error - The name 'charcoal' isn't a class - lib\features\worker\presentation\screens\worker_profile_screen.dart:135:54 - creation_with_non_type
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:142:48 - deprecated_member_use
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_screen.dart:161:19 - missing_identifier
+  error - Undefined name 'Menu' - lib\features\worker\presentation\screens\worker_profile_screen.dart:161:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_screen.dart:162:19 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_profile_screen.dart:170:34 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_screen.dart:170:50 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'charcoal' - lib\features\worker\presentation\screens\worker_profile_screen.dart:170:50 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_profile_screen.dart:196:35 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_screen.dart:196:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'danger' - lib\features\worker\presentation\screens\worker_profile_screen.dart:196:51 - const_with_undefined_constructor
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:232:29 - deprecated_member_use
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_profile_screen.dart:276:37 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_screen.dart:276:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\worker\presentation\screens\worker_profile_screen.dart:276:53 - const_with_undefined_constructor
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:284:30 - deprecated_member_use
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:82:7 - missing_identifier
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:82:9 - expected_token
+  error - Undefined name 'Update' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:82:9 - undefined_identifier
+  error - Undefined class 'user' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:82:16 - undefined_class
+warning - The value of the local variable 'role' isn't used - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:82:21 - unused_local_variable
+  error - Expected to find ';' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:82:21 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:111:24 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:111:40 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'background' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:111:40 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:118:11 - missing_identifier
+  error - Too many positional arguments: 0 expected, but 2 found - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:118:11 - extra_positional_arguments_could_be_named
+  error - Undefined name 'Correct' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:118:13 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:118:21 - expected_token
+  error - Illegal character '9989' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:118:21 - illegal_character
+  error - Undefined name '✅' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:118:21 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:119:13 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:138:15 - missing_identifier
+  error - Undefined name 'Header' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:138:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:139:15 - expected_token
+  error - The name 'charcoal' isn't a class - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:143:32 - creation_with_non_type
+  error - The name 'charcoal' isn't a class - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:146:34 - creation_with_non_type
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:169:15 - missing_identifier
+  error - Undefined name 'Full' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:169:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:169:22 - expected_token
+  error - Undefined name 'Name' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:169:22 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:170:15 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:180:15 - missing_identifier
+  error - Undefined name 'Phone' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:180:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:181:15 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:192:15 - missing_identifier
+  error - Undefined name 'City' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:192:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:193:15 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:203:15 - missing_identifier
+  error - Undefined name 'CNIC' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:203:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:204:15 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:216:15 - missing_identifier
+  error - Undefined name 'Experience' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:216:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:217:15 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:228:15 - missing_identifier
+  error - Undefined name 'Skills' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:228:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:229:15 - expected_token
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:258:32 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:259:47 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:259:47 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:263:34 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:264:49 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'primary' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:264:49 - const_with_undefined_constructor
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:265:49 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:265:49 - const_with_undefined_constructor
+  error - The argument type 'Object' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:281:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:283:53 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textDark' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:283:53 - const_with_undefined_constructor
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:293:15 - missing_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:294:15 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:316:15 - missing_identifier
+  error - Undefined name 'Save' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:316:17 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:316:22 - expected_token
+  error - Undefined name 'button' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:316:22 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:317:15 - expected_token
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:322:38 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:322:54 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'charcoal' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:322:54 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color'.  - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:378:35 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:378:51 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'border' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:378:51 - const_with_undefined_constructor
+  error - The argument type 'AppColors' can't be assigned to the parameter type 'Color?'.  - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:388:41 - argument_type_not_assignable
+  error - Expected to find '(' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:388:57 - expected_token
+  error - The class 'AppColors' doesn't have a constant constructor 'textLight' - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:388:57 - const_with_undefined_constructor
+  error - Expected a method, getter, setter or operator declaration - lib\firebase_options.dart:1:1 - expected_executable
+  error - Undefined class 'File' - lib\firebase_options.dart:1:3 - undefined_class
+  error - Expected to find ';' - lib\firebase_options.dart:1:8 - expected_token
+  error - Undefined class 'by' - lib\firebase_options.dart:1:18 - undefined_class
+   info - The variable name 'FlutterFire' isn't a lowerCamelCase identifier - lib\firebase_options.dart:1:21 - non_constant_identifier_names
+  error - Expected to find ';' - lib\firebase_options.dart:1:21 - expected_token
+   info - Missing type annotation - lib\firebase_options.dart:1:33 - strict_top_level_inference
+   info - The variable name 'CLI' isn't a lowerCamelCase identifier - lib\firebase_options.dart:1:33 - non_constant_identifier_names
+  error - Functions must have an explicit list of parameters - lib\firebase_options.dart:1:33 - missing_function_parameters
+  error - A function body must be provided - lib\firebase_options.dart:1:36 - missing_function_body
+  error - Expected a method, getter, setter or operator declaration - lib\firebase_options.dart:1:36 - expected_executable
+  error - Expected a method, getter, setter or operator declaration - lib\firebase_options.dart:2:1 - expected_executable
+   info - An uninitialized variable should have an explicit type annotation - lib\firebase_options.dart:2:3 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\firebase_options.dart:2:3 - strict_top_level_inference
+   info - The variable name 'ignore_for_file' isn't a lowerCamelCase identifier - lib\firebase_options.dart:2:3 - non_constant_identifier_names
+  error - Expected to find ';' - lib\firebase_options.dart:2:3 - expected_token
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\firebase_options.dart:2:3 - missing_const_final_var_or_type
+  error - Expected a method, getter, setter or operator declaration - lib\firebase_options.dart:2:18 - expected_executable
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\firebase_options.dart:2:20 - missing_const_final_var_or_type
+  error - Expected to find ';' - lib\firebase_options.dart:2:25 - expected_token
+  error - Undefined name 'lint' - lib\firebase_options.dart:2:25 - undefined_identifier
+  error - Directives must appear before any declarations - lib\firebase_options.dart:3:1 - directive_after_declaration
+  error - Directives must appear before any declarations - lib\firebase_options.dart:4:1 - directive_after_declaration
+  error - Expected an identifier - lib\main.dart:15:3 - missing_identifier
+  error - Expected to find ';' - lib\main.dart:15:5 - expected_token
+  error - Undefined class 'init' - lib\main.dart:15:14 - undefined_class
+warning - The value of the local variable 'await' isn't used - lib\main.dart:16:3 - unused_local_variable
+  error - Expected to find ';' - lib\main.dart:16:3 - expected_token
+  error - The keywords 'await' and 'yield' can't be used as identifiers in an asynchronous or generator function - lib\main.dart:16:3 - async_keyword_used_as_identifier
+  error - Expected an identifier - lib\main.dart:20:3 - missing_identifier
+  error - Expected to find ';' - lib\main.dart:20:5 - expected_token
+  error - Undefined name 'App' - lib\main.dart:20:5 - undefined_identifier
+  error - Undefined class 'Check' - lib\main.dart:20:9 - undefined_class
+warning - The value of the local variable 'disable' isn't used - lib\main.dart:20:15 - unused_local_variable
+  error - Expected to find ';' - lib\main.dart:20:15 - expected_token
+  error - Undefined class 'karo' - lib\main.dart:20:23 - undefined_class
+warning - The value of the local variable 'debug' isn't used - lib\main.dart:20:28 - unused_local_variable
+  error - Expected to find ';' - lib\main.dart:20:28 - expected_token
+  error - Undefined class 'mode' - lib\main.dart:20:34 - undefined_class
+warning - The value of the local variable 'mein' isn't used - lib\main.dart:20:39 - unused_local_variable
+  error - Expected to find ';' - lib\main.dart:20:39 - expected_token
+  error - Expected an identifier - lib\main.dart:24:3 - missing_identifier
+  error - Expected to find ';' - lib\main.dart:24:5 - expected_token
+  error - Undefined class 'init' - lib\main.dart:24:10 - undefined_class
+warning - The value of the local variable 'await' isn't used - lib\main.dart:25:3 - unused_local_variable
+  error - Expected to find ';' - lib\main.dart:25:3 - expected_token
+  error - The keywords 'await' and 'yield' can't be used as identifiers in an asynchronous or generator function - lib\main.dart:25:3 - async_keyword_used_as_identifier
+  error - The name 'await' is already defined - lib\main.dart:25:3 - duplicate_definition
+  error - Expected an identifier - lib\main.dart:28:27 - missing_identifier
+  error - Invalid constant value - lib\main.dart:28:27 - invalid_constant
+  error - Too many positional arguments: 0 expected, but 4 found - lib\main.dart:28:27 - extra_positional_arguments_could_be_named
+  error - Undefined name 'Riverpod' - lib\main.dart:28:29 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\main.dart:28:38 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\main.dart:28:38 - expected_token
+  error - Undefined name 'ka' - lib\main.dart:28:38 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\main.dart:28:41 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\main.dart:28:41 - expected_token
+  error - Undefined name 'root' - lib\main.dart:28:41 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\main.dart:28:46 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\main.dart:28:46 - expected_token
+  error - Undefined name 'wrapper' - lib\main.dart:28:46 - undefined_identifier
+  error - Expected to find ',' - lib\main.dart:29:7 - expected_token
+  error - The function 'formatCurrency' isn't defined - test\earnings_screen_test.dart:6:12 - undefined_function
+  error - The function 'formatCurrency' isn't defined - test\earnings_screen_test.dart:7:12 - undefined_function
+  error - The function 'parseWorkerFromFirestoreData' isn't defined - test\home_screen_test.dart:6:20 - undefined_function
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+1071 issues found. (ran in 27.5s)

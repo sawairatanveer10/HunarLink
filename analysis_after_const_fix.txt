@@ -1,0 +1,191 @@
+Analyzing hunarlink...                                          
+
+warning - Unused import: 'package:flutter/material.dart' - lib\core\router\app_router.dart:1:8 - unused_import
+warning - Unused import: 'package:hunarlink/features/customer/presentation/screens/home_screen.dart' - lib\core\router\app_router.dart:7:8 - unused_import
+warning - Unused import: 'package:hunarlink/features/worker/presentation/screens/worker_dashboard_screen.dart' - lib\core\router\app_router.dart:8:8 - unused_import
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:20:46 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:21:46 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:22:46 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:24:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:25:39 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:27:45 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\core\router\app_router.dart:28:51 - unnecessary_underscores
+   info - 'background' is deprecated and shouldn't be used. Use surface instead. This feature was deprecated after v3.18.0-0.1.pre - lib\core\theme\app_theme.dart:12:9 - deprecated_member_use
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:68:21 - deprecated_member_use
+   info - 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:69:39 - deprecated_member_use
+   info - 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:73:21 - deprecated_member_use
+   info - 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre - lib\core\theme\app_theme.dart:74:39 - deprecated_member_use
+  error - The argument type 'TabBarTheme' can't be assigned to the parameter type 'TabBarThemeData?'.  - lib\core\theme\app_theme.dart:81:20 - argument_type_not_assignable
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\core\theme\app_theme.dart:88:18 - argument_type_not_assignable
+warning - The value of the local variable '<unnamed>' isn't used - lib\features\auth\presentation\screens\onboarding_screen.dart:41:16 - unused_local_variable
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:44:38 - missing_identifier
+  error - Illegal character '8592' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:40 - illegal_character
+  error - Undefined name '←' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:40 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:43 - expected_token
+  error - Undefined name 'login' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:43 - undefined_identifier
+  error - Undefined class 'hona' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:49 - undefined_class
+warning - The value of the local variable 'chahiye' isn't used - lib\features\auth\presentation\screens\onboarding_screen.dart:44:54 - unused_local_variable
+  error - Expected an identifier - lib\features\auth\presentation\screens\onboarding_screen.dart:44:63 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:63 - expected_token
+  error - Undefined class 'otp' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:64 - undefined_class
+warning - The value of the local variable 'nahi' isn't used - lib\features\auth\presentation\screens\onboarding_screen.dart:44:68 - unused_local_variable
+  error - Expected to find ';' - lib\features\auth\presentation\screens\onboarding_screen.dart:44:68 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\auth\presentation\screens\onboarding_screen.dart:165:33 - deprecated_member_use
+   info - Missing type annotation - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - strict_top_level_inference
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - missing_method_parameters
+  error - Operator '/' should declare exactly 1 parameters, but 0 found - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - wrong_number_of_parameters_for_operator
+  error - Operator declarations must be preceded by the keyword 'operator' - lib\features\auth\presentation\screens\signup_screen.dart:23:38 - missing_keyword_operator
+  error - A function body must be provided - lib\features\auth\presentation\screens\signup_screen.dart:23:40 - missing_function_body
+  error - Expected a class member - lib\features\auth\presentation\screens\signup_screen.dart:23:40 - expected_class_member
+  error - Undefined class 'role' - lib\features\auth\presentation\screens\signup_screen.dart:23:48 - undefined_class
+   info - The variable name 'Future' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\signup_screen.dart:25:3 - non_constant_identifier_names
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\signup_screen.dart:25:3 - missing_method_parameters
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:25:10 - missing_identifier
+   info - Missing type annotation - lib\features\auth\presentation\screens\signup_screen.dart:25:16 - strict_top_level_inference
+  error - A function body must be provided - lib\features\auth\presentation\screens\signup_screen.dart:25:16 - missing_function_body
+  error - Expected an identifier - lib\features\auth\presentation\screens\signup_screen.dart:63:34 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\signup_screen.dart:63:36 - expected_token
+  error - Illegal character '8592' - lib\features\auth\presentation\screens\signup_screen.dart:63:36 - illegal_character
+  error - Undefined name '←' - lib\features\auth\presentation\screens\signup_screen.dart:63:36 - undefined_identifier
+  error - Undefined name 'worker' - lib\features\auth\presentation\screens\signup_screen.dart:63:38 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\signup_screen.dart:63:45 - expected_token
+  error - Undefined name 'setup' - lib\features\auth\presentation\screens\signup_screen.dart:63:45 - undefined_identifier
+  error - Undefined class 'pe' - lib\features\auth\presentation\screens\signup_screen.dart:63:51 - undefined_class
+warning - The value of the local variable 'bhejo' isn't used - lib\features\auth\presentation\screens\signup_screen.dart:63:54 - unused_local_variable
+  error - Expected to find ';' - lib\features\auth\presentation\screens\signup_screen.dart:63:54 - expected_token
+   info - Statements in an if should be enclosed in a block - lib\features\auth\presentation\screens\signup_screen.dart:79:7 - curly_braces_in_flow_control_structures
+  error - The class '_SplashScreenState' doesn't have an unnamed constructor - lib\features\auth\presentation\screens\splash_screen.dart:16:48 - new_with_undefined_constructor_default
+warning - The declaration '<unnamed>' isn't referenced - lib\features\auth\presentation\screens\splash_screen.dart:19:7 - unused_element
+  error - Missing concrete implementation of 'State.build' - lib\features\auth\presentation\screens\splash_screen.dart:19:7 - non_abstract_class_inherits_abstract_member
+  error - Constructors can't have a return type - lib\features\auth\presentation\screens\splash_screen.dart:27:5 - constructor_with_return_type
+  error - The name of a constructor must match the name of the enclosing class - lib\features\auth\presentation\screens\splash_screen.dart:27:11 - invalid_constructor_name
+  error - Can't have modifier 'const' here - lib\features\auth\presentation\screens\splash_screen.dart:27:26 - extraneous_modifier
+  error - Function-typed parameters can't specify 'const', 'final' or 'var' in place of a return type - lib\features\auth\presentation\screens\splash_screen.dart:27:26 - function_typed_parameter_var
+   info - The variable name 'Duration' isn't a lowerCamelCase identifier - lib\features\auth\presentation\screens\splash_screen.dart:27:32 - non_constant_identifier_names
+   info - Use the generic function type syntax to declare the parameter 'Duration' - lib\features\auth\presentation\screens\splash_screen.dart:27:32 - use_function_type_syntax_for_parameters
+  error - Named parameters must be enclosed in curly braces ('{' and '}') - lib\features\auth\presentation\screens\splash_screen.dart:27:48 - named_parameter_outside_group
+  error - Using a colon as the separator before a default value is no longer supported - lib\features\auth\presentation\screens\splash_screen.dart:27:48 - obsolete_colon_for_default_value
+  error - The await expression can only be used in an async function - lib\features\auth\presentation\screens\splash_screen.dart:29:19 - await_in_wrong_context
+  error - The instance member 'prefs' can't be accessed in an initializer - lib\features\auth\presentation\screens\splash_screen.dart:30:28 - implicit_this_reference_in_initializer
+  error - The instance member 'ref' can't be accessed in an initializer - lib\features\auth\presentation\screens\splash_screen.dart:31:18 - implicit_this_reference_in_initializer
+  error - Expected a class member - lib\features\auth\presentation\screens\splash_screen.dart:33:5 - expected_class_member
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:33:8 - missing_identifier
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:33:9 - missing_identifier
+  error - Expected to find ')' - lib\features\auth\presentation\screens\splash_screen.dart:33:10 - expected_token
+  error - A function body must be provided - lib\features\auth\presentation\screens\splash_screen.dart:33:19 - missing_function_body
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:33:25 - missing_identifier
+  error - Expected a class member - lib\features\auth\presentation\screens\splash_screen.dart:35:5 - expected_class_member
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:35:8 - missing_identifier
+   info - Missing type annotation - lib\features\auth\presentation\screens\splash_screen.dart:35:9 - strict_top_level_inference
+  error - Expected to find ')' - lib\features\auth\presentation\screens\splash_screen.dart:35:14 - expected_token
+  error - Expected a class member - lib\features\auth\presentation\screens\splash_screen.dart:37:7 - expected_class_member
+  error - Expected a class member - lib\features\auth\presentation\screens\splash_screen.dart:37:12 - expected_class_member
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:37:15 - missing_identifier
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:37:16 - missing_identifier
+  error - Expected to find ')' - lib\features\auth\presentation\screens\splash_screen.dart:37:17 - expected_token
+  error - Expected a class member - lib\features\auth\presentation\screens\splash_screen.dart:39:7 - expected_class_member
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:39:12 - missing_identifier
+  error - Methods must have an explicit list of parameters - lib\features\auth\presentation\screens\splash_screen.dart:39:12 - missing_method_parameters
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\presentation\screens\splash_screen.dart:42:4 - expected_executable
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\presentation\screens\splash_screen.dart:42:5 - expected_executable
+  error - Undefined name 'mounted' - lib\features\auth\presentation\screens\splash_screen.dart:46:8 - undefined_identifier
+  error - Undefined name 'mounted' - lib\features\auth\presentation\screens\splash_screen.dart:53:8 - undefined_identifier
+  error - Undefined name 'mounted' - lib\features\auth\presentation\screens\splash_screen.dart:64:10 - undefined_identifier
+  error - Undefined name 'context' - lib\features\auth\presentation\screens\splash_screen.dart:67:7 - undefined_identifier
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:67:35 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:67:37 - expected_token
+  error - Undefined name 'Worker' - lib\features\auth\presentation\screens\splash_screen.dart:67:37 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:67:44 - expected_token
+  error - Undefined name 'dashboard' - lib\features\auth\presentation\screens\splash_screen.dart:67:44 - undefined_identifier
+  error - Undefined name 'context' - lib\features\auth\presentation\screens\splash_screen.dart:69:7 - undefined_identifier
+  error - Expected an identifier - lib\features\auth\presentation\screens\splash_screen.dart:69:35 - missing_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:69:37 - expected_token
+  error - Undefined name 'Customer' - lib\features\auth\presentation\screens\splash_screen.dart:69:37 - undefined_identifier
+  error - Expected to find ';' - lib\features\auth\presentation\screens\splash_screen.dart:69:46 - expected_token
+  error - Undefined name 'home' - lib\features\auth\presentation\screens\splash_screen.dart:69:46 - undefined_identifier
+  error - Undefined name 'context' - lib\features\auth\presentation\screens\splash_screen.dart:72:5 - undefined_identifier
+  error - Undefined name 'context' - lib\features\auth\presentation\screens\splash_screen.dart:74:5 - undefined_identifier
+  error - Expected a method, getter, setter or operator declaration - lib\features\auth\presentation\screens\splash_screen.dart:107:1 - expected_executable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\book_worker_screen.dart:134:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\book_worker_screen.dart:242:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\book_worker_screen.dart:277:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_main_screen.dart:32:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_main_screen.dart:96:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_profile_screen.dart:50:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_profile_screen.dart:80:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_profile_screen.dart:204:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\my_bookings_screen.dart:89:36 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\customer\presentation\screens\my_bookings_screen.dart:123:43 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\my_bookings_screen.dart:140:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\my_bookings_screen.dart:160:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\my_bookings_screen.dart:200:53 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:54:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:136:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:142:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:232:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\worker_profile_screen.dart:284:30 - deprecated_member_use
+  error - The name 'EarningsScreen' isn't a class - lib\features\worker\presentation\screens\earnings_screen.dart:25:11 - creation_with_non_type
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\earnings_screen.dart:68:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\earnings_screen.dart:110:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\earnings_screen.dart:207:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\job_management_screen.dart:105:76 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\worker\presentation\screens\job_management_screen.dart:117:33 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\my_jobs_screen.dart:134:44 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\worker\presentation\screens\my_jobs_screen.dart:168:33 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:276:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:278:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:287:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:306:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:349:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:393:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:394:47 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:434:15 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:513:39 - unnecessary_underscores
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_dashboard_screen.dart:563:44 - deprecated_member_use
+  error - The name 'EarningsScreen' isn't a class - lib\features\worker\presentation\screens\worker_main_screen.dart:26:9 - creation_with_non_type
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:26:32 - missing_identifier
+  error - Illegal character '8592' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:34 - illegal_character
+  error - Undefined name '←' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:34 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:36 - expected_token
+  error - Undefined name 'add' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:36 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:40 - expected_token
+  error - Undefined name 'karo' - lib\features\worker\presentation\screens\worker_main_screen.dart:26:40 - undefined_identifier
+  error - Expected to find ',' - lib\features\worker\presentation\screens\worker_main_screen.dart:27:3 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:68:48 - missing_identifier
+  error - Expected to find ':' - lib\features\worker\presentation\screens\worker_main_screen.dart:68:48 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:69:29 - missing_identifier
+  error - The named parameter '' isn't defined - lib\features\worker\presentation\screens\worker_main_screen.dart:69:29 - undefined_named_parameter
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:74:56 - missing_identifier
+  error - Expected to find ':' - lib\features\worker\presentation\screens\worker_main_screen.dart:74:56 - expected_token
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:75:37 - missing_identifier
+  error - The method 'withOpacity' isn't defined for the type '<unknown>' - lib\features\worker\presentation\screens\worker_main_screen.dart:76:34 - undefined_method
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_main_screen.dart:118:35 - deprecated_member_use
+  error - Expected an identifier - lib\features\worker\presentation\screens\worker_main_screen.dart:131:21 - missing_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_main_screen.dart:195:23 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:54:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:136:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:142:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:232:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_screen.dart:284:30 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:143:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\worker\presentation\screens\worker_profile_setup_screen.dart:146:47 - deprecated_member_use
+  error - Expected an identifier - lib\main.dart:28:27 - missing_identifier
+  error - Invalid constant value - lib\main.dart:28:27 - invalid_constant
+  error - Too many positional arguments: 0 expected, but 4 found - lib\main.dart:28:27 - extra_positional_arguments_could_be_named
+  error - Undefined name 'Riverpod' - lib\main.dart:28:29 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\main.dart:28:38 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\main.dart:28:38 - expected_token
+  error - Undefined name 'ka' - lib\main.dart:28:38 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\main.dart:28:41 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\main.dart:28:41 - expected_token
+  error - Undefined name 'root' - lib\main.dart:28:41 - undefined_identifier
+  error - Arguments of a constant creation must be constant expressions - lib\main.dart:28:46 - const_with_non_constant_argument
+  error - Expected to find ',' - lib\main.dart:28:46 - expected_token
+  error - Undefined name 'wrapper' - lib\main.dart:28:46 - undefined_identifier
+  error - Expected to find ',' - lib\main.dart:29:7 - expected_token
+  error - The function 'formatCurrency' isn't defined - test\earnings_screen_test.dart:6:12 - undefined_function
+  error - The function 'formatCurrency' isn't defined - test\earnings_screen_test.dart:7:12 - undefined_function
+  error - The function 'parseWorkerFromFirestoreData' isn't defined - test\home_screen_test.dart:6:20 - undefined_function
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+187 issues found. (ran in 11.1s)
